@@ -211,3 +211,17 @@
 	gap: var(--oco-space-2);
 	margin-bottom: var(--oco-space-4);
 }
+
+/* Touch: die Vorschaubilder im Strom sind Verweise - 44er-Fläche, das Bild
+   bleibt, wie es ist (Dateisymbole 32, Vorschauen 50). Gleiche Grenze wie im
+   Kern (schmales Fenster oder grober Zeiger). */
+@media (max-width: 600px), (pointer: coarse) {
+	.box .messagecontainer > a:has(> img.preview) {
+		display: inline-flex;
+		align-items: center;
+		justify-content: center;
+		min-width: 44px;
+		min-height: 44px;
+		vertical-align: top;
+	}
+}

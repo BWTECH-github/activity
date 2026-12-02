@@ -62,3 +62,24 @@ table.activitysettings td.small label {
 #body-settings.oco-shell #app-content #activity_notifications .activity_select_group:hover {
 	text-decoration: underline;
 }
+
+/* Touch: Kopf- und Zeilenschalter mit 44er-Fläche (vorher 24 und 28 hoch).
+   Im Kopf steht ein einzelnes Wort, dort zentriert Flex. Der Zeilentext
+   enthält Auszeichnungen (<strong>); als Flex-Kinder verlören sie ihre
+   Wortabstände, deshalb dort Polster statt Flex. Gleiche Grenze wie im Kern
+   (schmales Fenster oder grober Zeiger). */
+@media (max-width: 600px), (pointer: coarse) {
+	#body-settings.oco-shell #app-content #activity_notifications .activity_select_group {
+		min-height: 44px;
+	}
+
+	#body-settings.oco-shell #app-content #activity_notifications thead .activity_select_group {
+		display: inline-flex;
+		align-items: center;
+	}
+
+	#body-settings.oco-shell #app-content #activity_notifications tbody .activity_select_group {
+		padding-top: 12px;
+		padding-bottom: 12px;
+	}
+}
