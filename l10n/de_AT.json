@@ -44,6 +44,13 @@
     "If the button does not work, open this address:" : "Falls die Schaltfläche nicht funktioniert, öffnen Sie diese Adresse:",
     "Loading activities…" : "Aktivitäten werden geladen…",
     "Switch all %s notifications on or off" : "Alle %s-Benachrichtigungen ein- oder ausschalten",
-    "Switch this row on or off: %s" : "Diese Zeile ein- oder ausschalten: %s"
+    "Switch this row on or off: %s" : "Diese Zeile ein- oder ausschalten: %s",
+    "_{parameterList} and {linkStart}%n more{linkEnd}_::_{parameterList} and {linkStart}%n more{linkEnd}_" : ["{parameterList} und {linkStart}%n mehr{linkEnd}", "{parameterList} und {linkStart}%n mehr{linkEnd}"],
+    "_and %n more _::_and %n more _" : ["und %n mehr ", "und %n mehr "],
+    "%1$s via %2$s" : "%1$s per %2$s",
+    "List your own file actions in the stream" : "Deine eigenen Datei-Aktivitäten im Stream auflisten",
+    "As soon as possible" : "Schnellstmöglich",
+    "Settings" : "Einstellungen",
+    "RSS feed URL" : "RSS-Feed-Adresse"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

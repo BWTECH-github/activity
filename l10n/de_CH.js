@@ -50,6 +50,9 @@ OC.L10N.register(
     "If the button does not work, open this address:" : "Falls die Schaltfläche nicht funktioniert, öffnen Sie diese Adresse:",
     "Loading activities…" : "Aktivitäten werden geladen…",
     "Switch all %s notifications on or off" : "Alle %s-Benachrichtigungen ein- oder ausschalten",
-    "Switch this row on or off: %s" : "Diese Zeile ein- oder ausschalten: %s"
+    "Switch this row on or off: %s" : "Diese Zeile ein- oder ausschalten: %s",
+    "%1$s via %2$s" : "%1$s per %2$s",
+    "Settings" : "Einstellungen",
+    "RSS feed URL" : "RSS-Feed-Adresse"
 },
 "nplurals=2; plural=(n != 1);");
