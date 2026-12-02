@@ -51,6 +51,7 @@
     "_{parameterList} and {linkStart}%n more{linkEnd}_::_{parameterList} and {linkStart}%n more{linkEnd}_" : ["{parameterList} und {linkStart}%n mehr{linkEnd}","{parameterList} und {linkStart}%n mehr{linkEnd}"],
     "_and %n more _::_and %n more _" : ["und %n mehr ","und %n mehr "],
     "List your own file actions in the stream" : "Deine eigenen Datei-Aktivitäten im Stream auflisten",
-    "As soon as possible" : "Schnellstmöglich"
+    "As soon as possible" : "Schnellstmöglich",
+    "Filter" : "Filter"
 },"pluralForm" :"nplurals=2; plural=(n != 1);"
 }

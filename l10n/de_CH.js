@@ -53,6 +53,7 @@ OC.L10N.register(
     "Switch this row on or off: %s" : "Diese Zeile ein- oder ausschalten: %s",
     "Settings" : "Einstellungen",
     "RSS feed URL" : "RSS-Feed-Adresse",
-    "%1$s via %2$s" : "%1$s per %2$s"
+    "%1$s via %2$s" : "%1$s per %2$s",
+    "Filter" : "Filter"
 },
 "nplurals=2; plural=(n != 1);");
